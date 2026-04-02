@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Specula",
+  "version": "0.1.0",
+  "description": "Specula：将选中文本渲染为 LaTeX 或 Mermaid",
+  "permissions": ["contextMenus", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["modal.html", "modal-page.js", "vendor/**/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

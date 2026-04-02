@@ -1,0 +1,11 @@
+{
+  "name": "specula-ext",
+  "private": true,
+  "scripts": {
+    "vendor": "mkdir -p vendor/katex && cp -R node_modules/katex/dist/. vendor/katex/ && cp node_modules/mermaid/dist/mermaid.min.js vendor/mermaid.min.js"
+  },
+  "dependencies": {
+    "katex": "0.16.11",
+    "mermaid": "11.14.0"
+  }
+}
